@@ -6,8 +6,12 @@ See https://github.com/KhronosGroup/basis_universal/blob/a660e7be16d667a25698904
 
 ## Fix warnings
 
-This are only needed because KTX-Software includes basis_universal as a subrepo (submodule) and likes to build everything with `-Werror` set. The warnings were new in basis_universal v2.0.0. Prior versions needed no warning fixes.
+These fixes are only needed because KTX-Software includes basis_universal as a subrepo (submodule) and likes to build everything with `-Werror` set. The warnings were new in basis_universal v2.0.0. Prior versions needed no warning fixes.
 
 ## Fix `reuse lint`
+
+It fails due to a missing license file: BSD-3-Clause.txt for a license used in several source files.
+
+This also updates from the deprecated `.reuse/dep5` to `REUSE.toml`. 
 
 ## .gitignore tweaks
