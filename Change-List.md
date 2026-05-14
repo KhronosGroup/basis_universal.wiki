@@ -10,7 +10,7 @@ These fixes are only needed because KTX-Software includes basis_universal as a s
 
 ## Fix `reuse lint`
 
-It fails due to a missing license file: BSD-3-Clause.txt for a license used in several source files.
+It fails due to a missing license file: BSD-3-Clause.txt for a license used in several source files. The license text file is now included.
 
 The deprecated `.reuse/dep5` has been updated to `REUSE.toml`.
 
