@@ -12,6 +12,6 @@ These fixes are only needed because KTX-Software includes basis_universal as a s
 
 It fails due to a missing license file: BSD-3-Clause.txt for a license used in several source files.
 
-This also updates from the deprecated `.reuse/dep5` to `REUSE.toml`. 
+The deprecated `.reuse/dep5` has been updated to `REUSE.toml`.
 
 ## .gitignore tweaks
