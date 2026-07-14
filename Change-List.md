@@ -15,3 +15,5 @@ It fails due to a missing license file: BSD-3-Clause.txt for a license used in s
 The deprecated `.reuse/dep5` has been updated to `REUSE.toml`.
 
 ## .gitignore tweaks
+
+These ignore the myriad files created in the source tree when running Binomial tests intended to make the work area a more pleasant place to work.
