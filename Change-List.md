@@ -16,4 +16,4 @@ The deprecated `.reuse/dep5` has been updated to `REUSE.toml`.
 
 ## .gitignore tweaks
 
-These ignore the myriad files created in the source tree when running Binomial tests intended to make the work area a more pleasant place to work.
+These ignore the myriad files created in the source tree when running Binomial tests. They are intended to make the Git work area a more pleasant place to work.
