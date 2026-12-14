@@ -4,9 +4,17 @@
 
 See https://github.com/KhronosGroup/basis_universal/blob/a660e7be16d667a2569890430e630ce66d31ac59/CMakeLists.txt#L6-L38
 
+## Fix compile issues
+
+* #include \<exception\> for std::terminate in basisu_containers_impl.h. Recent clang versions won't compile this file without it.
+
+* Fix summing of a cluster's colors in etc1_optimizer::init() in external/basis_universal/encoder/basisu_etc.cpp. Fixes https://github.com/BinomialLLC/basis_universal/issues/476.
+
 ## Fix warnings
 
-Raised by c++20, GCC 15 and MSVC. These fixes are only needed because KTX-Software includes basis_universal as a subrepo (submodule) and likes to build everything with `-Werror` set. The warnings were new in basis_universal v2.0.0. Prior versions needed no warning fixes.
+Raised by c++20, GCC 15.2 and MSVC. These fixes are only needed because KTX-Software includes basis_universal as a subrepo (submodule) and likes to build everything with `-Werror` set. The warnings were new in basis_universal v2.0.0. Prior versions needed no warning fixes.
+
+Fixing one warning from g++15.2 required a code change: swapping the calloc params in `external/basis_universal/encoder/basisu_opencl.cpp`. This is so the param specified as `sizeof(x)` is passed as the "size" param.
 
 ## Fix `reuse lint`
 
